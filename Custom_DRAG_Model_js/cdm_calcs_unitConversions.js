@@ -517,7 +517,7 @@ function unitConvert(unitType,value,originalUnit,newUnit){
             switch(originalUnit){
                 case 19: conTo = 1.0;                           break;
                 case 20: conTo = 9.80665 * 0.45359237;          break;
-                case 148: conTo = 0.000001;                     break;
+                case 148: conTo = 0.00001;                     break;
                 case 149: conTo = 9.80665;                      break;
                 case 150: conTo = 1000;                         break;
                 case 151: conTo = 9.80665;                      break;
@@ -526,7 +526,7 @@ function unitConvert(unitType,value,originalUnit,newUnit){
             switch(newUnit){
                 case 19: conFrom = 1.0;                         break;
                 case 20: conFrom = 1 / (9.80665 * 0.45359237);  break
-                case 148: conFrom = 1 / 0.000001;               break;
+                case 148: conFrom = 1 / 0.00001;               break;
                 case 149: conFrom = 1 / 9.80665;                break;
                 case 150: conFrom = 1 / 1000;                   break;
                 case 151: conFrom = 1 / 9.80665;                break;
