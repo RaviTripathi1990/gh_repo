@@ -518,7 +518,7 @@ function unitconvert(unit_type,value,orig_unit,new_unit){
             switch(orig_unit){
                 case 19: conto = 1.0;                           break;
                 case 20: conto = 9.80665 * 0.45359237;          break;
-                case 148: conto = 0.000001;                     break;
+                case 148: conto = 0.00001;                     break;
                 case 149: conto = 9.80665;                      break;
                 case 150: conto = 1000;                         break;
                 case 151: conto = 9.80665;                      break;
@@ -527,7 +527,7 @@ function unitconvert(unit_type,value,orig_unit,new_unit){
             switch(new_unit){
                 case 19: confrom = 1.0;                         break;
                 case 20: confrom = 1 / (9.80665 * 0.45359237);  break
-                case 148: confrom = 1 / 0.000001;               break;
+                case 148: confrom = 1 / 0.00001;               break;
                 case 149: confrom = 1 / 9.80665;                break;
                 case 150: confrom = 1 / 1000;                   break;
                 case 151: confrom = 1 / 9.80665;                break;
