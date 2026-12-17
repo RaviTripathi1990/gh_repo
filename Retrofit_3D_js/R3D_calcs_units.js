@@ -1,3 +1,4 @@
+//------Lat Update:17-12-2026 by Ravi Tripathi ------------
 function unitindex(unit_name){
 	var index = 0
 
@@ -1158,7 +1159,7 @@ function unitconvert(unit_type,value,orig_unit,new_unit){
 			conto = 9.80665 * 0.45359237
 			break;
 			case 148:
-			conto = 0.000001
+			conto = 0.00001
 			break;
 			case 149:
 			conto = 9.80665
@@ -1180,7 +1181,7 @@ function unitconvert(unit_type,value,orig_unit,new_unit){
 			confrom = 1 / (9.80665 * 0.45359237)
 			break;
 			case 148:
-			confrom = 1 / 0.000001
+			confrom = 1 / 0.00001
 			break;
 			case 149:
 			confrom = 1 / 9.80665
